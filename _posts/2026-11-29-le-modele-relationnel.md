@@ -1,8 +1,8 @@
 ---
 layout: post
-title:  "Le modèle Relationnel"
+title:  "Le modèle relationnel"
 ---
 
-# Le modèle Relationnel
+# Le modèle relationnel
 
-Le modèle Relationnel
+Le modèle relationnel
